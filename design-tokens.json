@@ -1,0 +1,53 @@
+{
+  "colors": {
+    "primary": "#00AB9B",
+    "secondary": "#101D3B",
+    "coral": "#F37766",
+    "blue": "#0481C8",
+    "white": "#FFFFFF",
+    "navy60": "rgba(16, 29, 59, 0.6)",
+    "navy40": "rgba(16, 29, 59, 0.4)",
+    "navy10": "rgba(16, 29, 59, 0.1)",
+    "navy5": "rgba(16, 29, 59, 0.05)",
+    "teal5": "rgba(0, 171, 155, 0.05)"
+  },
+  "spacing": {
+    "base": 8,
+    "scale": [4, 8, 16, 24, 32, 48, 64]
+  },
+  "borderRadius": {
+    "button": 8,
+    "card": 16,
+    "input": 16,
+    "pill": 24
+  },
+  "typography": {
+    "fontFamily": "'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif",
+    "sizes": {
+      "h1": 24,
+      "h2": 18,
+      "h3": 16,
+      "body": 14,
+      "small": 12,
+      "micro": 10
+    },
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "bold": 700
+    }
+  },
+  "shadows": {
+    "card": "0px 8px 32px -4px rgba(16, 29, 59, 0.1)",
+    "button": "0px 4px 12px -4px rgba(16, 29, 59, 0.1)",
+    "fab": "0px 16px 24px -8px rgba(16, 29, 59, 0.1)"
+  },
+  "animations": {
+    "durations": {
+      "micro": "100ms",
+      "quick": "150ms",
+      "standard": "250ms",
+      "medium": "300ms"
+    }
+  }
+}
